@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1013355651365",
+    "project_id": "polyclinicapp-v2",
+    "storage_bucket": "polyclinicapp-v2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013355651365:android:378ea903bbf238f70dfacc",
+        "android_client_info": {
+          "package_name": "com.perman.polyclinicapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXYZOfaQibmjuXSsktK9PVJcxRuvV51IA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
